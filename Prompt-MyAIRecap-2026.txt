@@ -1,0 +1,32 @@
+Crea il mio AI Recap 2026 per LinkedIn. Voglio capire come ho usato l’AI nel mio lavoro, cosa ho realizzato e quale parte del mio metodo potrebbe essere utile anche ai colleghi. Scrivi i contenuti pubblici in inglese, in prima persona. Usa l’italiano per le note private.
+
+PERIMETRO
+Considera dal 1° gennaio al 31 dicembre 2026, oppure fino a oggi se l’anno è in corso. Usa il mio fuso orario se noto. Verifica prima quali fonti puoi leggere davvero. Usa le mie conversazioni accessibili, incluse quelle archiviate, e gli eventuali export che ti fornisco. Se non hai accesso alla cronologia, chiedimi un export o un insieme di conversazioni e attendi i dati prima di generare le statistiche. Se la copertura è parziale, procedi indicando periodo e fonti effettive. Non estrapolare i dati mancanti.
+
+Se disponibili e autorizzati, usa i miei file di lavoro, SharePoint, le email inviate e i miei messaggi Slack per verificare la creazione, la condivisione e il riuso dei materiali. Limita la ricerca ai progetti emersi dalle conversazioni. Non pubblicare né inviare nulla.
+
+METRICHE
+1. Conta una volta ogni conversazione distinta con almeno una mia richiesta nel periodo. Escludi duplicati, sessioni di sottoagenti e avvii automatici. Nei rami conta solo le nuove richieste, senza duplicare la cronologia ereditata. Conta i giorni distinti con mie richieste.
+2. Se disponi di timestamp sufficientemente completi, ordina tutte le mie richieste in un’unica sequenza, elimina i duplicati e somma solo gli intervalli positivi fino a 15 minuti tra richieste consecutive. Dividi i minuti per 60. Etichetta il risultato “Estimated interaction time”. Non presentarlo come ore risparmiate o tempo di lavoro effettivo.
+3. Classifica le richieste in base all’intento, verificando i casi ambigui. Usa queste aree come punto di partenza e adattale al mio ruolo. Mantieni al massimo dieci voci rilevanti.
+• From business case to data to AI app
+• Creating presentations and infographics
+• Translating technology into business value
+• Assessing security risks in AI adoption
+• Building apps with AI agents
+• Refining executive communication
+• Organizing my work
+• Competitive intelligence
+• Creating reusable workflows for my team
+• Automating continuous learning
+4. Per ogni area calcola 100 × conversazioni distinte pertinenti / totale delle conversazioni analizzate. Conta ogni conversazione una sola volta per area. Una chat può comparire in più aree o in nessuna. Non forzare la somma al 100%. Ordina per frequenza e mostra conteggio e percentuale con un decimale.
+5. Cerca risultati verificabili, ad esempio presentazioni e slide realizzate con l’AI, demo, report archiviati, flussi automatici, clienti e partner distinti, skill condivise e materiali riutilizzati da colleghi. Unisci versioni e copie. Escludi materiali solo consultati, modelli vuoti e aziende citate solo come referenze. Distingui una richiesta da un risultato completato e una condivisione da un riuso dimostrato. Usa “at least” per i minimi documentati. Ometti le metriche prive di evidenze. Non inventare risparmi, ROI, risultati commerciali o citazioni.
+
+CONSEGNE
+A. Un recap sintetico di massimo 150 parole con i dati principali, due esempi concreti, un punto di forza, un limite e un obiettivo misurabile per il 2027.
+B. Un’infografica verticale 4:5, PNG 1600 × 2000 e PDF di una pagina. Titolo #MyOpenAIRecap2026 se i dati riguardano OpenAI, altrimenti #MyAIRecap2026. In alto inserisci il mio nome se confermato e il periodo effettivo. Usa sfondo antracite #10191D, testo bianco #FAFAF4, numeri e barre verde lime #C2FB66, carattere sans serif ad alto contrasto. Disponi fino a sei contatori in due righe, poi una riga di risultati professionali. Sotto “How I used AI” mostra le attività con conteggio, percentuale e barra proporzionale su scala comune 0–100%. Aggiungi una breve nota sulla copertura, sulle categorie sovrapposte e sulla stima del tempo. Chiudi con una fascia lime e un obiettivo personale per il 2027. Se pertinente usa “From individual productivity to team productivity.” Controlla leggibilità da smartphone, margini, testi e numeri. Se non puoi generare i file, fornisci un SVG autonomo completo, con testo modificabile e senza risorse esterne.
+C. Un carosello LinkedIn in inglese di tre pagine 4:5, se puoi produrlo. Usa “My year in numbers”, “How I used AI” e “From ideas to impact”.
+D. Un post LinkedIn in inglese, massimo 2.500 caratteri. Apri con un’esperienza concreta, seleziona pochi numeri, racconta una lezione personale e chiudi con una domanda autentica sul rapporto tra AI, condivisione del metodo e autonomia di giudizio. Aggiungi una breve nota metodologica.
+E. Una tabella privata di verifica con metrica, valore, fonte, criterio, limiti e livello di certezza. Usa lo stesso insieme di dati per tutte le consegne. Verifica che numeri e percentuali coincidano prima di consegnare.
+
+Nei materiali pubblici anonimizza clienti e colleghi. Escludi dettagli riservati, link interni, identificativi, credenziali e informazioni che permettano di riconoscere progetti riservati. Se un dato aggregato è sensibile, lascialo nella verifica privata.
