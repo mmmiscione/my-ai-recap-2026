@@ -28,3 +28,39 @@ Turn your own AI conversations into a personal year in review, a LinkedIn infogr
 Which part of your approach would you teach a colleague? Which part would you want them to challenge?
 
 If you share your recap, consider using **#MyOpenAIRecap2026** or **#MyAIRecap2026**. This is an independent community prompt.
+
+## License & Free Usage
+
+This project is freely available to everyone.
+
+You are welcome to use, share, adapt and improve these
+prompts for personal, educational and professional purposes.
+
+This work is licensed under the
+[Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+Attribution is required when sharing or adapting the
+original material.
+
+AI service provider fees and usage limitations may apply.
+
+## Disclaimer
+
+This is an independent personal project, created and
+maintained by Michele Maria Miscione.
+
+The views, opinions and recommendations expressed in
+this repository are solely my own and do not necessarily
+reflect the views, positions or policies of Oracle
+Corporation or any of its affiliates.
+
+This project is neither sponsored nor endorsed by Oracle.
+
+The materials are provided "as is", without warranties
+of any kind. Users are responsible for verifying
+AI-generated outputs and complying with applicable
+privacy, security and organizational policies.
+
+---
+
+© 2026 Michele Maria Miscione
