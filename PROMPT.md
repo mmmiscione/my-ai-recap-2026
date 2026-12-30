@@ -57,7 +57,6 @@ Include a short note on coverage, overlapping categories and time estimates. Che
 - An executive summary of up to 150 words.
 - A downloadable PNG and single-page PDF. If file generation is unavailable, provide complete standalone SVG with editable text and no external resources.
 - A three-page LinkedIn carousel if supported: My year in numbers, How I used AI, From ideas to impact.
-- A personal LinkedIn post under 2,500 characters. Open with a real example and include a lesson, a question about sharing knowledge while preserving independent judgment, and a short methodology note.
 - A separate private validation table with each metric, value, source, method, limitations and confidence.
 
 Use the same data across all outputs. Verify consistency. Remove client and colleague names, internal URLs, identifiers, credentials, confidential information and recognizable project details from public materials. Keep sensitive aggregates private. Flag any remaining uncertainty for my review.
